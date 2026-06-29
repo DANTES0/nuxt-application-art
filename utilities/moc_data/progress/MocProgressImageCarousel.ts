@@ -12,6 +12,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['design', 'ui'],
     image: img1,
     date: '2024-03-15',
+    width: 3000,
+    height: 3000,
   },
   {
     id: 2,
@@ -20,6 +22,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['frontend', 'vue'],
     image: img2,
     date: '2024-03-15',
+    width: 2184,
+    height: 4016,
   },
   {
     id: 3,
@@ -28,6 +32,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['mobile', 'react'],
     image: img3,
     date: '2024-03-15',
+    width: 3844,
+    height: 1859,
   },
   {
     id: 4,
@@ -36,6 +42,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['backend', 'node'],
     image: img1,
     date: '2024-03-15',
+    width: 3000,
+    height: 3000,
   },
   {
     id: 5,
@@ -44,6 +52,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['data', 'charts'],
     image: img2,
     date: '2024-03-20',
+    width: 2184,
+    height: 4016,
   },
   {
     id: 6,
@@ -52,6 +62,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['ux', 'profile'],
     image: img3,
     date: '2024-03-20',
+    width: 3844,
+    height: 1859,
   },
   {
     id: 7,
@@ -60,6 +72,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['auth', 'security'],
     image: img1,
     date: '2024-01-10',
+    width: 3000,
+    height: 3000,
   },
   {
     id: 8,
@@ -68,6 +82,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['payment', 'stripe'],
     image: img2,
     date: '2024-01-22',
+    width: 2184,
+    height: 4016,
   },
   {
     id: 9,
@@ -76,6 +92,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['search', 'elasticsearch'],
     image: img3,
     date: '2024-02-05',
+    width: 3844,
+    height: 1859,
   },
   {
     id: 10,
@@ -84,6 +102,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['websocket', 'realtime'],
     image: img1,
     date: '2024-02-14',
+    width: 3000,
+    height: 3000,
   },
   {
     id: 11,
@@ -92,6 +112,8 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['storage', 'aws'],
     image: img2,
     date: '2024-02-28',
+    width: 2184,
+    height: 4016,
   },
   {
     id: 12,
@@ -100,5 +122,7 @@ export const MocDataImageCarousel: TypeProgressImageCarousel[] = [
     tags: ['config', 'ui'],
     image: img3,
     date: '2024-03-01',
+    width: 3844,
+    height: 1859,
   },
 ]

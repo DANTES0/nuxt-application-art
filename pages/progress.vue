@@ -1,8 +1,26 @@
 <script setup lang="ts">
+import Dialog from '~/components/progress/Dialog.vue'
+import PinBoard from '~/components/progress/pinBoard/PinBoard.vue'
 import type { TypeProgressImageCarousel } from '~/types/progress/TypeProgressImageCarousel'
 import { MocDataProgressCardResult } from '~/utilities/moc_data/progress/MocProgressCardResult'
 import { MocDataImageCarousel } from '~/utilities/moc_data/progress/MocProgressImageCarousel'
 const model = ref(null)
+const isActiveDialogImages = ref(false)
+const isSelectedDialogTitle = ref('')
+const dialogImagesItems = ref<TypeProgressImageCarousel[]>([])
+
+const formatedLocaleDate = (date: string) => {
+  const datePrototype = new Date(date)
+  return datePrototype.toLocaleDateString('ru-RU', {
+    day: 'numeric',
+    month: 'long',
+  })
+}
+const openDialog = (date: string, items: TypeProgressImageCarousel[]) => {
+  isActiveDialogImages.value = true
+  isSelectedDialogTitle.value = formatedLocaleDate(date)
+  dialogImagesItems.value = items
+}
 // const parsedArray = ref<
 //   | {
 //       date: string
@@ -35,6 +53,13 @@ const groupedImages = computed(() => {
 </script>
 
 <template>
+  <Dialog
+    v-model="isActiveDialogImages"
+    :title="isSelectedDialogTitle"
+    :items="dialogImagesItems"
+  />
+
+  <PinBoard />
   <div class="d-flex justify-center ga-8 flex-wrap">
     <ProgressCardResult
       v-for="(item, index) in MocDataProgressCardResult"
@@ -51,7 +76,9 @@ const groupedImages = computed(() => {
           v-slot="{ isSelected, toggle }"
         >
           <v-card class="ma-3 pa-4 d-flex align-center flex-column" color="transparent" flat>
-            <div style="font-weight: 500">2 февраля • 4 работ</div>
+            <div style="font-weight: 500">
+              {{ formatedLocaleDate(item.date) }} • {{ item.items.length }} работы
+            </div>
             <div
               class="position-relative d-flex align-center justify-center ga-8"
               style="width: 300px; height: 250px"
@@ -89,7 +116,9 @@ const groupedImages = computed(() => {
                 :src="item.items[0]?.image"
               ></v-img>
             </div>
-            <v-btn class="rounded-xl text-none">Открыть</v-btn>
+            <v-btn class="rounded-xl text-none" @click="openDialog(item?.date, item?.items)"
+              >Открыть</v-btn
+            >
           </v-card>
         </v-slide-group-item>
       </v-slide-group>

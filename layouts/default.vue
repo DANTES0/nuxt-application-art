@@ -1,4 +1,8 @@
-<script lang="ts"></script>
+<script lang="ts" setup>
+import { useTheme } from 'vuetify'
+
+const theme = useTheme()
+</script>
 
 <template>
   <v-app style="background: #f8fafc">
@@ -25,6 +29,13 @@
             value="myProgress"
             :to="'/progress'"
           />
+          <v-divider />
+          <v-list-item
+            title="Поменять тему"
+            prepend-icon="mdi-theme-light-dark"
+            @click="() => theme.toggle()"
+          />
+          <v-list-item title="Выйти из аккаунта" prepend-icon="mdi-logout" />
         </v-list>
       </v-navigation-drawer>
       <v-container class="flex-grow-1">

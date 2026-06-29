@@ -5,4 +5,6 @@ export interface TypeProgressImageCarousel {
   tags: string[]
   image: string
   date: string
+  width: number
+  height: number
 }
